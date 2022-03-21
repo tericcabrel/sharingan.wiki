@@ -1,5 +1,7 @@
 Here are the features the web application will provide:
 
+## Main features
+
 * Create a folder: There is no depth limit
 
 * Rename, delete, move a folder
@@ -34,9 +36,14 @@ Here are the features the web application will provide:
 
 * Search a snippet by keyword, language, filename, folder name
 
-* Sign up with Github, Google, and Email
+* Sign up with Github, Twitter, and Stackoverflow
 
 * Forgot and reset password
+
+* Import Gist from GitHub
+
+
+## Features to add later
 
 * Update the user profile, password, notification settings
 
@@ -51,8 +58,6 @@ Here are the features the web application will provide:
 * Create IntelliJ plugin
 
 * Export all the snippets as a zip folder
-
-* Import Gist from GitHub
 
 * Add shortcut
 
